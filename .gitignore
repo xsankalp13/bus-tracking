@@ -1,0 +1,43 @@
+# Binaries and executables
+/dist/
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Main project binary (standard naming)
+main
+server
+
+# Test binaries and coverage
+*.test
+*.out
+coverage.txt
+
+# Dependency directory (only if using 'go mod vendor')
+vendor/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+config.yaml
+!config.example.yaml
+
+# Hot reload tools (like 'air')
+tmp/
+.air.toml
+
+# IDE - VS Code
+.vscode/
+*.code-workspace
+
+# IDE - JetBrains (GoLand)
+.idea/
+*.iml
+
+# Operating System files
+.DS_Store
+Thumbs.db
