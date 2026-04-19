@@ -6,10 +6,10 @@ bin/
 *.dll
 *.so
 *.dylib
-
+*.sh
 # Main project binary (standard naming)
 main
-server
+
 
 # Test binaries and coverage
 *.test

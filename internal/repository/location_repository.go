@@ -45,7 +45,7 @@ func UpsertLocation(req models.LocationRequest) error {
 	cache.RDB.Set(context.Background(),
 		"bus:"+req.DeviceID,
 		data,
-		5*time.Minute,
+		15*time.Second,
 	)
 
 	return nil
